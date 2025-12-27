@@ -1,0 +1,217 @@
+# CBN Crypto Asset Regulations (2024)
+# Central Bank of Nigeria - Digital Asset Policy Framework
+
+## Overview
+
+The Central Bank of Nigeria (CBN) has established comprehensive regulations for crypto asset service providers operating in Nigeria. All entities involved in cryptocurrency trading, exchange, or custody services must comply with these requirements.
+
+## Rule 1: BVN Verification Requirement
+
+**All crypto exchanges operating in Nigeria MUST verify Bank Verification Numbers (BVN) for Nigerian customers.**
+
+Requirements:
+- Customer BVN must be verified before allowing trading
+- BVN verification must be integrated into the KYC process
+- Records must be maintained for 7 years minimum
+- Failed verification must result in account suspension
+
+Penalty for non-compliance: ₦10 million fine + license suspension
+
+## Rule 2: Licensing Requirements
+
+Crypto asset service providers must obtain a license from CBN before commencing operations.
+
+Types of licenses:
+1. **Crypto Exchange License** - For platforms facilitating crypto trading
+   - Minimum capital: ₦500 million
+   - Processing time: 90-120 days
+   - Annual renewal: ₦5 million
+
+2. **Crypto Custody License** - For entities holding crypto on behalf of customers
+   - Minimum capital: ₦300 million
+   - Insurance requirement: 100% of assets under custody
+   - Processing time: 60-90 days
+
+3. **Payment Token Issuance License** - For companies issuing stablecoins
+   - Minimum capital: ₦1 billion
+   - Reserve requirement: 100% backing in fiat
+   - Monthly audits required
+
+## Rule 3: Anti-Money Laundering (AML) Compliance
+
+All crypto platforms must implement robust AML procedures:
+
+### Transaction Monitoring
+- Flag transactions above ₦5 million
+- Monitor for suspicious patterns
+- Report suspicious activities to EFCC within 24 hours
+- Maintain transaction records for 10 years
+
+### Customer Due Diligence
+- Tier 1: Phone number + BVN (Limit: ₦300,000/day)
+- Tier 2: ID card + Proof of address + BVN (Limit: ₦5 million/day)
+- Tier 3: Enhanced due diligence + Source of funds (Unlimited)
+
+### Prohibited Activities
+- Transactions with sanctioned countries (FATF blacklist)
+- Mixing/tumbling services
+- Privacy coins (Monero, Zcash, etc.)
+- Anonymous trading
+
+Penalty for AML violations: ₦50 million + criminal prosecution
+
+## Rule 4: Know Your Customer (KYC) Requirements
+
+Minimum KYC information required:
+
+**For Individuals:**
+- Full legal name
+- Date of birth
+- Residential address
+- Phone number (verified via OTP)
+- Email address
+- Bank Verification Number (BVN)
+- Government-issued ID (Driver's License, Passport, National ID)
+- Proof of address (Utility bill, Bank statement)
+- Source of funds declaration (for transactions > ₦5 million)
+
+**For Corporate Entities:**
+- Company name and registration number (CAC)
+- Certificate of Incorporation
+- Memorandum and Articles of Association
+- Board resolution authorizing crypto trading
+- List of beneficial owners (>25% ownership)
+- Directors' details and KYC
+- Tax Identification Number (TIN)
+- Audited financial statements (last 2 years)
+
+## Rule 5: Transaction Limits and Reporting
+
+### Daily Transaction Limits
+- Tier 1 KYC: ₦300,000
+- Tier 2 KYC: ₦5,000,000
+- Tier 3 KYC: Unlimited (with prior notification for >₦50 million)
+
+### Reporting Requirements
+- Transactions above ₦5 million: Report to CBN within 24 hours
+- Cash deposits above ₦1 million: Prohibited
+- International transfers above $10,000: Require CBN approval
+- Aggregated monthly reports: Due by 5th of following month
+
+## Rule 6: Custody and Security Standards
+
+Crypto exchanges must implement:
+
+### Hot Wallet Limits
+- Maximum 10% of total assets in hot wallets
+- Multi-signature requirements (minimum 3-of-5)
+- Daily withdrawal limits
+- Real-time balance monitoring
+
+### Cold Storage
+- Minimum 90% of assets in cold storage
+- Geographic distribution across 3+ locations
+- Offline key generation and storage
+- Annual security audits by certified firms
+
+### Insurance
+- Mandatory insurance covering 100% of hot wallet assets
+- Coverage for hacks, theft, employee fraud
+- Minimum coverage: ₦500 million
+
+Penalty for security breaches: License revocation + customer compensation
+
+## Rule 7: Consumer Protection
+
+### Disclosure Requirements
+- Clear fee structure (no hidden charges)
+- Risk warnings on every page
+- Educational materials for new users
+- Terms of service in simple English
+
+### Dispute Resolution
+- Dedicated customer support (24/7)
+- Response time: Maximum 48 hours
+- Escalation to CBN ombudsman
+- Compensation fund: ₦100 million minimum
+
+### Prohibited Practices
+- Guaranteed returns/profits
+- Margin trading above 2x leverage
+- Lending customer crypto without consent
+- Commingling customer and company funds
+
+## Rule 8: Tax Compliance
+
+Crypto platforms must:
+- Collect Tax Identification Numbers (TIN) from users
+- Report annual crypto income to FIRS
+- Withhold 10% capital gains tax on profits > ₦1 million
+- Issue annual tax statements to customers
+- Submit quarterly returns to FIRS
+
+## Rule 9: Advertising and Marketing
+
+### Permitted
+- Educational content about crypto
+- Platform features and benefits
+- Testimonials (with disclaimers)
+
+### Prohibited
+- Promises of specific returns
+- Celebrity endorsements without disclosure
+- Targeting minors (under 18)
+- False or misleading claims
+- Comparison with banking products
+
+Penalty for false advertising: ₦20 million + public retraction
+
+## Rule 10: Operational Requirements
+
+### Staffing
+- Compliance officer (mandatory)
+- AML/CFT specialist
+- Security/IT lead
+- Customer support team (minimum 5 staff)
+
+### Infrastructure
+- Physical office in Nigeria
+- Nigerian bank account
+- Local data storage (customer data)
+- Disaster recovery plan
+- Business continuity insurance
+
+### Audits
+- Annual financial audit (by certified firm)
+- Quarterly AML audit
+- Annual penetration testing
+- Monthly reconciliation reports
+
+## Penalties for Non-Compliance
+
+| Violation | Fine | Additional Penalty |
+|-----------|------|-------------------|
+| Operating without license | ₦100 million | Criminal prosecution |
+| KYC violation | ₦10 million | Account suspension |
+| AML breach | ₦50 million | License revocation |
+| Security breach | ₦20 million | Customer compensation |
+| Tax evasion | 300% of tax owed | Criminal prosecution |
+| False advertising | ₦20 million | Public correction |
+
+## Effective Date
+
+These regulations came into effect on January 1, 2024. All existing crypto platforms must achieve full compliance by June 30, 2024 or cease operations.
+
+## Contact CBN
+
+For license applications and compliance queries:
+- Email: fintech@cbn.gov.ng
+- Phone: +234-1-462-7777
+- Website: https://www.cbn.gov.ng/fintechlicensing
+- Address: Central Bank of Nigeria, Plot 33, Abubakar Tafawa Balewa Way, Central Business District, Abuja
+
+---
+
+**Disclaimer:** This is a simplified summary. Obtain official regulations from CBN website. Consult a licensed lawyer for legal advice.
+
+**Last Updated:** December 27, 2025

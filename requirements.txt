@@ -1,0 +1,14 @@
+# No dependencies yet - keeping it simple
+# Add these when implementing advanced features:
+
+# For PDF parsing (future):
+# pypdf2==3.0.0
+# pdfplumber==0.10.0
+
+# For semantic search (future):
+# openai==1.0.0
+# sentence-transformers==2.2.0
+
+# For web scraping CBN website (future):
+# beautifulsoup4==4.12.0
+# requests==2.31.0
